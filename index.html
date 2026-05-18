@@ -1,145 +1,430 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ka">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hot Bite</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="" href="logo.png">
+    <link rel="icon" type="" href="logo.jpg">
 </head>
 <body>
 <header>
     <nav>
           <div class="left-side">
-        <img id="navlogo" src="logo.png" alt="website logo">
+        <img id="navlogo" src="logo.jpg" alt="website logo">
         <span id="nametext">Hot Bite</span>
     </div>
      <ul>
-            <li class="buttons"><a href="index.html">Menu</a></li>
-            <li class="buttons"><a href="aboutus.html">About Us</a></li>
-            <li class="buttons"><a href="tel:+995510002769">Contact Us</a></li>
+            <li class="buttons"><a href="index.html">მენიუ</a></li>
+            <li class="buttons"><a href="aboutus.html">ჩვენს შესახებ</a></li>
+            <li class="buttons"><a href="tel:+995510002769">დაგვიკავშირდით</a></li>
     </ul>
     </nav>
 </header>
 <div class="slider">
     <div class="slide-track">
-        <div class="slide"><img src="panini1.jpg" alt=""></div>
-        <div class="slide"><img src="panini2.jpg" alt=""></div>
-        <div class="slide"><img src="panini3.jpg" alt=""></div>
-        <div class="slide"><img src="panini4.jpg" alt=""></div>
-        <div class="slide"><img src="panini5.jpg" alt=""></div>
-        <div class="slide"><img src="panini6.jpg" alt=""></div>
+        <div class="slide"><img src="1.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="2.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="3.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="4.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="5.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="6.jpg" alt="panini photo"></div>
         
-        <div class="slide"><img src="panini1.jpg" alt=""></div>
-        <div class="slide"><img src="panini2.jpg" alt=""></div>
-        <div class="slide"><img src="panini3.jpg" alt=""></div>
-        <div class="slide"><img src="panini4.jpg" alt=""></div>
-        <div class="slide"><img src="panini5.jpg" alt=""></div>
-        <div class="slide"><img src="panini6.jpg" alt=""></div>
+        <div class="slide"><img src="7.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="8.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="9.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="11.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="13.jpg" alt="panini photo"></div>
+        <div class="slide"><img src="14.jpg" alt="panini photo"></div>
     </div>
 </div>
-<section class="menu-section">
-    <h2 class="menu-title">ჩვენი მენიუ</h2>
+<section class="category-section">
+    <h2 class="section-title">კატეგორიები</h2>
+    
+    <div class="category-grid">
+        <div class="category-card" onclick="toggleMenu('panini-menu')">
+            <div class="category-image">
+                <img src="1.jpg" alt="პანინი">
+            </div>
+            <span class="category-name">პანინი</span>
+        </div>
+
+        <div class="category-card" onclick="toggleMenu('hotdog-menu')">
+            <div class="category-image">
+                <img src="4.jpg" alt="ჰოთ დოგი">
+            </div>
+            <span class="category-name">ჰოთ დოგი</span>
+        </div>
+
+        <div class="category-card" onclick="toggleMenu('salatebi-menu')">
+            <div class="category-image">
+                <img src="8.jpg" alt="სალათები და ბოულები">
+            </div>
+            <span class="category-name">სალათები და ბოულები</span>
+        </div>
+
+        <div class="category-card" onclick="toggleMenu('combos-menu')">
+            <div class="category-image">
+                <img src="11.jpg" alt="კომბო მენიუები">
+            </div>
+            <span class="category-name">კომბო მენიუები</span>
+        </div>
+
+        <div class="category-card" onclick="toggleMenu('garniri-menu')">
+            <div class="category-image">
+                <img src="13.jpg" alt="გარნირი">
+            </div>
+            <span class="category-name">გარნირი</span>
+        </div>
+
+        <div class="category-card" onclick="toggleMenu('drinks-menu')">
+            <div class="category-image">
+                <img src="19.jpg" alt="სასმელები">
+            </div>
+            <span class="category-name">სასმელები</span>
+        </div>
+
+
+       </div> <div id="panini-menu" class="sub-menu-container">
+        <h3>პანინი</h3>
+        <div class="menu-container">
+            <div class="menu-item">
+                <img src="1.jpg" alt="ქათმის პანინი">
+                <div class="item-info">
+                    <h3>ქათმის პანინი</h3>
+                    <p class="description">პური ჩაბატა, ქათმის ფილე, დამარინადებული კომბოსტო, ხახვი, აისბერგი, პომიდორი, მოცარელა, სპეც სოუსი</p>
+                    <div class="order-container">
+                        <span class="price">17 ლარი</span>
+                    </div>
+                </div>
+            </div>   
+        
+
+        <div class="menu-item">
+            <img src="2.jpg" alt="სალიამის პანინი">
+            <div class="item-info">
+                <h3>სალიამის პანინი</h3>
+                <p class="description">პური ჩაბატა,სალიამი , დამარინადებული კომბოსტო,ხახვი, პომიდორი, აისბერგი, მოცარელა, სპეც სოუსი, პესტო, რუკოლა.</p>
+                <div class="order-container">
+                    <span class="price">13 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="3.jpg" alt="მწვადის პანინი">
+            <div class="item-info">
+                <h3>მწვადის პანინი</h3>
+                <p class="description">პური ჩაბატა, სპეც სოუსი, კირტი, პომიდორი, აისბერგი, ხახვი, ღორის ხორცი, სულგუნი.</p>
+                <div class="order-container">
+                    <span class="price">19 ლარი</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="hotdog-menu" class="sub-menu-container">
+    <h3>ჰოთ დოგი</h3>
     <div class="menu-container">
-        <div class="menu-item">
-            <img src="panini1.jpg" alt="პანინი ქათმით">
-            <div class="item-info">
-    <h3>პანინი ქათმით</h3>
-    <div class="order-container">
-        <p class="price">12ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-
-        <div class="menu-item">
-            <img src="panini2.jpg" alt="პანინი საქონლით">
-            <div class="item-info">
-    <h3>პანინი საქონლით</h3>
-    <div class="order-container">
-        <p class="price">12ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-
-        <div class="menu-item">
-            <img src="panini3.jpg" alt="პანინი ღორით">
-            <div class="item-info">
-    <h3>პანინი ღორით</h3>
-    <div class="order-container">
-        <p class="price">12ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-
-        <div class="menu-item">
-            <img src="panini4.jpg" alt="პანინი ლორით">
-            <div class="item-info">
-    <h3>პანინი ლორით</h3>
-    <div class="order-container">
-        <p class="price">10ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-
-        <div class="menu-item">
-            <img src="panini5.jpg" alt="ვეგანური პანინი">
-            <div class="item-info">
-    <h3>ვეგანური პანინი</h3>
-    <div class="order-container">
-        <p class="price">10ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-
-        <div class="menu-item">
-            <img src="panini6.jpg" alt="პანინი ცხვრით">
-            <div class="item-info">
-    <h3>პანინი ცხვრით</h3>
-    <div class="order-container">
-        <p class="price">14ლ</p>
-        <div class="buttons">
-            <a href="tel:+995510002769">შეუკვეთე</a>
-        </div>
-    </div>
-</div>
-        </div>
-    </div>
-</section>
         
+        <div class="menu-item">
+            <img src="4.jpg" alt="კლასიკური ჰოთ დოგი">
+            <div class="item-info">
+                <h3>კლასიკური ჰოთ დოგი</h3>
+                <p class="description">პური, კეჩუპი,მაიონეზი, მდოგვი, სოსისი.</p>
+                <div class="order-container">
+                    <span class="price">10 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="5.jpg" alt="ყველის ჰოთ დოგი">
+            <div class="item-info">
+                <h3>ყველის ჰოთ დოგი</h3>
+                <p class="description">პური, სპეც სოუსი, ყველიანი სოსისი, ჩედარი.</p>
+                <div class="order-container">
+                    <span class="price">13 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="6.jpg" alt="ქაბაბის ჰოთ დოგი">
+            <div class="item-info">
+                <h3>ქაბაბის ჰოთ დოგი</h3>
+                <p class="description">პური,სპეც სოუსი, ქაბაბი.</p>
+                <div class="order-container">
+                    <span class="price">13 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="7.jpg" alt="საფირმო ჰოთ დოგი">
+            <div class="item-info">
+                <h3>საფირმო ჰოთ დოგი</h3>
+                <p class="description">პური, სპეც სოუსი, ყველის სოუსი, სოსისი, ჩედარი, ჰალაპენიო.</p>
+                <div class="order-container">
+                    <span class="price">14 ლარი</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="salatebi-menu" class="sub-menu-container">
+    <h3>სალათები და ბოულები</h3>
+    <div class="menu-container">
+        
+        <div class="menu-item">
+            <img src="8.jpg" alt="სალათები და ბოულები">
+            <div class="item-info">
+                <h3>სალათები და ბოულები</h3>
+                <p class="description">აისბერგი, ცეზარის სოუსი, გახუხული პური, ქათამი, პომიდორი, ყველი.</p>
+                <div class="order-container">
+                    <span class="price">13 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="logo.jpg" alt="კლასიკური ბოული">
+            <div class="item-info">
+                <h3>კლასიკური ბოული</h3>
+                <p class="description">აისბერგი, კარტოფილი ფრი, დამარინადებული კომბოსტო, სპეც სოური, ხახვი, პომიდორი, ფრი.</p>
+                <div class="order-container">
+                    <span class="price">13 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="9.jpg" alt="ქათმის ბოული">
+            <div class="item-info">
+                <h3>ცხელი გველთევზას როლი</h3>
+                <p class="description">აისბერგი, კარტოფილი ფრი, დამარინადებული კომბოსტო, სპეც სოური, ხახვი, პომიდორი, ფრი, ქათამი.</p>
+                <div class="order-container">
+                    <span class="price">15 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="garniri-menu" class="sub-menu-container">
+    <h3>გარნირი</h3>
+    <div class="menu-container">
+        
+        <div class="menu-item">
+            <img src="13.jpg" alt="ფრი პატარა">
+            <div class="item-info">
+                <h3>ფრი პატარა</h3>
+                <div class="order-container">
+                    <span class="price">6 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="14.jpg" alt="ფრი დიდი">
+            <div class="item-info">
+                <h3>ფრი დიდი</h3>
+                <div class="order-container">
+                    <span class="price">8 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="15.jpg" alt="ფრი ყველით">
+            <div class="item-info">
+                <h3>ფრი ყველით</h3>
+                <div class="order-container">
+                    <span class="price">10 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="16.jpg" alt="ნაგეცი 3ც.">
+            <div class="item-info">
+                <h3>ნაგეცი 3ც.</h3>
+                <div class="order-container">
+                    <span class="price">4 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="17.jpg" alt="ნაგეცი 5ც.">
+            <div class="item-info">
+                <h3>ნაგეცი 5ც.</h3>
+                <div class="order-container">
+                    <span class="price">7 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="combos-menu" class="sub-menu-container">
+    <h3>კომბო მენიუები</h3>
+    <div class="menu-container">
+        
+        <div class="menu-item">
+            <img src="11.jpg" alt="ბურგერი">
+            <div class="item-info">
+                <h3>ბურგერი</h3>
+                <p class="description">პური, ბურგერის სოუსი,ქათმის შნიცელი, აისბერგი, პომიდორი, ჩედარი.</p>
+                <div class="order-container">
+                    <span class="price">18 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="12.jpg" alt="ქართული დაფა (მწვადის პანინი დაქაბაბის ჰოთ დოგი)">
+            <div class="item-info">
+                <h3>ქართული დაფა (მწვადის პანინი დაქაბაბის ჰოთ დოგი)</h3>
+                <div class="order-container">
+                    <span class="price">25 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="drinks-menu" class="sub-menu-container">
+    <h3>სასმელები</h3>
+    <div class="menu-container">
+        
+        <div class="menu-item">
+            <img src="18.jpg" alt="მთის წყალი">
+            <div class="item-info">
+                <h3>მთის წყალი</h3>
+                <div class="order-container">
+                    <span class="price">2 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="19.jpg" alt="კოკა კოლა">
+            <div class="item-info">
+                <h3>კოკა კოლა</h3>
+                <div class="order-container">
+                    <span class="price">3.5 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="20.jpg" alt="ფანტა">
+            <div class="item-info">
+                <h3>ფანტა</h3>
+                <div class="order-container">
+                    <span class="price">3.5 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="21.jpg" alt="სპრაიტი">
+            <div class="item-info">
+                <h3>სპრაიტი</h3>
+                <div class="order-container">
+                    <span class="price">3.5 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="22.jpg" alt="ფორთოხლის ფრეში 350 მლ">
+            <div class="item-info">
+                <h3>ფორთოხლის ფრეში 350 მლ</h3>
+                <div class="order-container">
+                    <span class="price">15 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="23.jpg" alt="ბროწეულის ფრეში 350 მლ">
+            <div class="item-info">
+                <h3>ბროწეულის ფრეში 350 მლ</h3>
+                <div class="order-container">
+                    <span class="price">15 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="24.jpg" alt="ფრეში მიქსი 350 მლ">
+            <div class="item-info">
+                <h3>ფრეში მიქსი 350 მლ</h3>
+                <div class="order-container">
+                    <span class="price">15 ლარი</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+<script>
+    function toggleMenu(menuId) {
+        // ყველა სხვა მენიუს დახურვა
+        document.querySelectorAll('.sub-menu-container').forEach(menu => {
+            if(menu.id !== menuId) menu.classList.remove('active');
+        });
+        
+        // არჩეული მენიუს გამოჩენა/დამალვა
+        const selectedMenu = document.getElementById(menuId);
+        selectedMenu.classList.toggle('active');
+        
+        // გვერდის ოდნავ ჩამოწევა მენიუზე
+        if(selectedMenu.classList.contains('active')) {
+            setTimeout(() => {
+                selectedMenu.scrollIntoView({ behavior: 'smooth' });
+            }, 200);
+        }
+    }
+</script>
+
     </body>
+
 </html>
 <footer>
     <div class="footer-container">
         <div class="footer-info">
-            <p><strong>მისამართი:</strong> ბათუმი, მაზნიშვილის 10</p>
-            <p><strong>ტელეფონი:</strong> <a href="tel:+995510002769">+995 510 002 769</a></p>
+            <p><strong>მისამართი:</strong> ბათუმი, გიორგი მაზნიაშვილის 14</p>
+            <p><strong>ტელეფონი:</strong> <a href="tel:+995550002769">+995 550 00 27 69</a></p>
         </div>
 
         <div class="footer-socials">
             <p>გვიპოვეთ სოციალურ ქსელებში:</p>
             <div class="social-icons">
-                <a href="facebook.com" class="icon-link"><img src="facebook.png" alt="Facebook"></a>
-                <a href="instagram.com" class="icon-link"><img src="instagram.png" alt="Instagram"></a>
-                <a href="tiktok.com" class="icon-link"><img src="tik-tok.png" alt="TikTok"></a>
+                <a href="https://www.facebook.com/share/18XPiBPmqf/" class="icon-link">
+                    <img src="facebook.png" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/hotbitebatumi?igsh=MTVtMndnYzdkeG9kZg==" class="icon-link">
+                    <img src="instagram.png" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/@hot.bite67?_r=1&_t=ZS-96TOzU7uT5x
+" class="icon-link">
+                    <img src="tik-tok.png" alt="Tiktok">
+                </a>
             </div>
         </div>
     </div>
     <div class="footer-bottom">
-        <p>&copy; 2024 Hot Bite. ყველა უფლება დაცულია.</p>
+        <p>&copy; 2026 Hot Bite. ყველა უფლება დაცულია.</p>
     </div>
 </footer>
